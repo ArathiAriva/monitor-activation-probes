@@ -1,0 +1,47 @@
+# Credentials and local configuration
+.env
+.env.*
+*.env
+*.pem
+*.key
+.netrc
+secrets/
+credentials*.json
+token.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloads, model checkpoints and local experiment outputs
+data/
+datasets/
+downloads/
+activations/
+checkpoints/
+outputs/
+runs/
+logs/
+*.log
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+!probes/*/*.npz
+*.jsonl
+*.parquet
+*.zip
+*.tar*
+acts_*-anchor-L*.json
+messages.json
+generated-ids.json
+review-json/
+frozen-scores.csv
+fibs-numeric.csv

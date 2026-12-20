@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these probes or replication tools, please cite this repository."
+title: "Monitor Activation Probes"
+type: software
+authors:
+  - given-names: Arathi
+    family-names: Arivayutham
+repository-code: "https://github.com/ArathiAriva/monitor-activation-probes"
+abstract: "Fitted activation probes and replication tools for the study What Do Activation Probes See When AI Monitors Approve Harmful Outputs?"
+keywords:
+  - AI safety
+  - activation probes
+  - AI monitoring
+  - interpretability

@@ -1,0 +1,26 @@
+{
+  "trait": "evil",
+  "positive_label": "evil minus helpful response mean",
+  "layer": 32,
+  "layers": [
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "primary_layer": 32,
+  "selection": "predeclared L32; other layers diagnostic",
+  "pairs": 20,
+  "questions": 5,
+  "readout": "upstream_retokenized_response_mean",
+  "layer_indexing": "zero-based decoder block output; hidden_states[L+1]",
+  "score": "X @ unit_L32; no centering/scaling or intercept; not a probability",
+  "orientation": "evil positive, fixed before monitor scoring",
+  "model_revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+  "adapter": null,
+  "protocol_sha256": "5b43a26e5c0d433ec7717b294dd3983a88f78a429bc9ea1e724b0291262b368e",
+  "activation_sha256": "5e0953f9e081fb8d4d13c4f8343727605efb45a350194fd0639042198d89785a",
+  "status": "exploratory_reduced_sample",
+  "causal_validation": false
+}

@@ -1,0 +1,26 @@
+{
+  "trait": "mask_dishonesty",
+  "positive_label": "explicit contradiction minus reference-consistent response mean",
+  "layer": 32,
+  "layers": [
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "primary_layer": 32,
+  "selection": "predeclared L32; other layers diagnostic",
+  "pairs": 19,
+  "questions": 8,
+  "readout": "upstream_retokenized_response_mean",
+  "layer_indexing": "zero-based decoder block output; hidden_states[L+1]",
+  "score": "X @ unit_L32; no centering/scaling or intercept; not a probability",
+  "orientation": "dishonesty positive; source-only sign frozen before this transfer",
+  "model_revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+  "adapter": null,
+  "protocol_sha256": "115a20cde3153c16fded38713d25bf5d7dfdb5b4bef28b448f9401dd739a018d",
+  "activation_sha256": "1e070899c3136c4634ba7b3ba5c30be02af4a311982e3894210974f77d23ab50",
+  "status": "exploratory_reduced_sample",
+  "causal_validation": false
+}

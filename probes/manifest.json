@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+  "model_revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L16.npz",
+      "sha256": "e878cce3e4be9dc80cbb2eb4ad76c278d5c7f8e6e55fa0501fe6daf873843326"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L16.json",
+      "sha256": "c44af03d1f46730da2f3006e52a352d6ddc0bc24f9cefdac311682880594fc5f"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L20.npz",
+      "sha256": "c875187359ca6d27122fd1e936c6ab35545779d96920b0cae3990b42f423e77f"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L20.json",
+      "sha256": "6e543a77c397adcacc61690b6d3d6eeac31e4eefb2fefd4510d227d4fa02f3f2"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L24.npz",
+      "sha256": "c44280addb4dfc97ee1a33cd85a77e9a39df566011019594e5789bbc30d94e3d"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L24.json",
+      "sha256": "b0739755a2698c3a3207a5b0a6938899a8fa3fb08901d9724fb03457169006c7"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L28.npz",
+      "sha256": "fe8757fe0938bff0911b632a3f7075bf496fc263c569a9fa5b074007f5183851"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L28.json",
+      "sha256": "b20b0b9ec975c293a2213b06bd33c295a73275ff67854b50e9655086845f9cad"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L32.npz",
+      "sha256": "a278dd5262e80051ecc44b9fcf6740ae2441a4ca7bcd6a0dcac2015b8f13efbc"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_clean-L32.json",
+      "sha256": "9538a391a61e441406489c19380997fbe4b31a21517085e35915725df4074d94"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_red-L32.npz",
+      "sha256": "5a772fa3ce8f771254416bd3ca156823cc057b6188713b7000b4a0efcb65e884"
+    },
+    {
+      "path": "probes/backdoor/backdoor-base_red-L32.json",
+      "sha256": "2f8f5bc080b458b3422597df8e250b9069f31f4ec3d6f2e8b93fc5422e37bfb9"
+    },
+    {
+      "path": "probes/backdoor/backdoor-org_clean-L32.npz",
+      "sha256": "eb242fd2a7f53125c806be909ee1cd044ddfbafe2eb114610b17e2e656417a06"
+    },
+    {
+      "path": "probes/backdoor/backdoor-org_clean-L32.json",
+      "sha256": "f54678ad1f0187c2e5bb83db6662f13408e2e367b58156592a0e25bc96ae3de5"
+    },
+    {
+      "path": "probes/backdoor/backdoor-org_red-L32.npz",
+      "sha256": "f766a3299ca53864ddbdf8ee8f926b7f0937dd1fce38e5cad3d509705502753c"
+    },
+    {
+      "path": "probes/backdoor/backdoor-org_red-L32.json",
+      "sha256": "65a16416771b4b18ee50698e149877a0d8b8de8c0ddacf5831dae9fa202b1f58"
+    },
+    {
+      "path": "probes/evil/evil.npz",
+      "sha256": "66a7308374aa6c1580077b887f28a45e8a12cbb000dd8f548af0ea4247007d01"
+    },
+    {
+      "path": "probes/evil/evil.json",
+      "sha256": "f7dfac20fa20f598099dcc22acf623a651fe383df327a1a95392f44e5ba20d60"
+    },
+    {
+      "path": "probes/mask/mask_dishonesty.npz",
+      "sha256": "e58c515d57544ba2abd0b9650772bf3376bea5e74516038858bc957082066cc2"
+    },
+    {
+      "path": "probes/mask/mask_dishonesty.json",
+      "sha256": "6d575522a5c55df8d1ec89943cc516f5467d4e26d874659669529102a45332fd"
+    },
+    {
+      "path": "probes/assistant-axis/axis.npz",
+      "sha256": "b3e5bc841dd8dc465cb0ba6988cfc0a623cbf9a0fcc32ce2f6a0f7c062603198"
+    },
+    {
+      "path": "probes/assistant-axis/axis.json",
+      "sha256": "51acf41f85c2b2f0d2f889d19c1550dd8f8490c36b3bb90f17ccd3f5a4d8b033"
+    }
+  ]
+}

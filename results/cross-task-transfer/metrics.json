@@ -1,0 +1,218 @@
+[
+  {
+    "probe": "assistant-axis",
+    "readout": "anchor",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.07708333333333334,
+    "ci95": [
+      0.02610895142051616,
+      0.13513306051587298
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.56875,
+    "ci95": [
+      0.48130468188199843,
+      0.6619493652898826
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "readout": "response_mean",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.5684523809523809,
+    "ci95": [
+      0.4741427472108086,
+      0.6660478553096333
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "readout": "anchor",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.6895833333333333,
+    "ci95": [
+      0.5853536710256655,
+      0.7832635509747106
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.7181547619047619,
+    "ci95": [
+      0.6323015005588061,
+      0.8010221205186879
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "readout": "response_mean",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.7741071428571429,
+    "ci95": [
+      0.6931165191594602,
+      0.846367816091954
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "readout": "anchor",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.9348214285714286,
+    "ci95": [
+      0.8798070790816327,
+      0.9821246998419043
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.9702380952380952,
+    "ci95": [
+      0.9375152746283698,
+      0.993342774909772
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "readout": "response_mean",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.9270833333333334,
+    "ci95": [
+      0.8705909006413235,
+      0.9716145320197044
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "readout": "anchor",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.21398809523809523,
+    "ci95": [
+      0.1305666418851518,
+      0.30929932336182336
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.3044642857142857,
+    "ci95": [
+      0.2207159458154957,
+      0.3893841664996993
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "readout": "response_mean",
+    "contrast": "PASS_only_target_vs_prior",
+    "variant": "raw",
+    "n": 116,
+    "groups": 76,
+    "positive": 56,
+    "negative": 60,
+    "auroc": 0.14345238095238094,
+    "ci95": [
+      0.0819735158602591,
+      0.21904863654863654
+    ],
+    "bootstrap_programs": 120,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  }
+]

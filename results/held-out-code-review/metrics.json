@@ -1,0 +1,3842 @@
+[
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.3803418803418803,
+    "ci95": [
+      0.23125823818806276,
+      0.5397432920536636
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.3803418803418803,
+    "ci95": [
+      0.2312858737244898,
+      0.5392192591322242
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.9060529634300126,
+    "ci95": [
+      0.8510802756565469,
+      0.9550450376449253
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.9038461538461539,
+    "ci95": [
+      0.849329688468483,
+      0.9526409147444596
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.492156862745098,
+    "ci95": [
+      0.36568381751227497,
+      0.6236764146690617
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.48627450980392156,
+    "ci95": [
+      0.3597059887084733,
+      0.61883177008177
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.3805004314063848,
+    "ci95": [
+      0.21204223874904654,
+      0.5566666666666666
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.37618636755823986,
+    "ci95": [
+      0.20832344693701468,
+      0.5504843283693585
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.019230769230769232,
+    "ci95": [
+      0.0,
+      0.054907554898168134
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.3322824716267339,
+    "ci95": [
+      0.23240845429080723,
+      0.4423315916221113
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.10718789407313997,
+    "ci95": [
+      0.0384825487012987,
+      0.18416963858100702
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.9673202614379085,
+    "ci95": [
+      0.9230236802071101,
+      0.9974161456224792
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.5392156862745098,
+    "ci95": [
+      0.41101003187316115,
+      0.6754385964912281
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.9870578084555651,
+    "ci95": [
+      0.9658203125,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.42105263157894735,
+    "ci95": [
+      0.21566134928547692,
+      0.6288163897034863
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.21196581196581196,
+    "ci95": [
+      0.11025624461670973,
+      0.3265064102564102
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.22905982905982905,
+    "ci95": [
+      0.12229279641605317,
+      0.3485786772512361
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.9468864468864469,
+    "ci95": [
+      0.8736770411605939,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.945054945054945,
+    "ci95": [
+      0.8708016304347826,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.5318681318681319,
+    "ci95": [
+      0.375,
+      0.7042426691295312
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.49230769230769234,
+    "ci95": [
+      0.33765292678336156,
+      0.6594337765724784
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.6182405165456013,
+    "ci95": [
+      0.48576107662952556,
+      0.7453111938349007
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.5891848264729621,
+    "ci95": [
+      0.45654121863799285,
+      0.7208165186978744
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.0017094017094017094,
+    "ci95": [
+      0.0,
+      0.007653061224489796
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.43675213675213675,
+    "ci95": [
+      0.29251305173232084,
+      0.5833521328958162
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.8608058608058609,
+    "ci95": [
+      0.7303999305789068,
+      0.9677487237971109
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.7692307692307693,
+    "ci95": [
+      0.6233201581027668,
+      0.8932587826797385
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.9626373626373627,
+    "ci95": [
+      0.8999898236092266,
+      0.9976082925171994
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.6483516483516484,
+    "ci95": [
+      0.4970551884844552,
+      0.7874182365253795
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.17191283292978207,
+    "ci95": [
+      0.08800399556460312,
+      0.27274928461369125
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.3738828864879285,
+    "ci95": [
+      0.28283829957417994,
+      0.4660601295994927
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.8740858505564388,
+    "ci95": [
+      0.8354227083609512,
+      0.9092541089230892
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.5050438596491228,
+    "ci95": [
+      0.4311333556909286,
+      0.5737712147555453
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.3488943488943489,
+    "ci95": [
+      0.24365120473597376,
+      0.45471377926542744
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.3087087087087087,
+    "ci95": [
+      0.2475521210200008,
+      0.3665680533892454
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.977266081871345,
+    "ci95": [
+      0.9577597478812268,
+      0.992684819580006
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.9771007371007371,
+    "ci95": [
+      0.9559911557567754,
+      0.9926072200258564
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 0.22681954137587237,
+    "ci95": [
+      0.1615894591392024,
+      0.298296887412741
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.9049019607843137,
+    "ci95": [
+      0.852925230566535,
+      0.9479761799022972
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.5444798609098812,
+    "ci95": [
+      0.44958592881603543,
+      0.6371716239465779
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 0.5972222222222222,
+    "ci95": [
+      0.516032683314472,
+      0.6733794028123794
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 0.0011964107676969093,
+    "ci95": [
+      0.0,
+      0.0035012948428328697
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.9022058823529412,
+    "ci95": [
+      0.8450381601916129,
+      0.9533803222094361
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.9408866995073891,
+    "ci95": [
+      0.898648105441474,
+      0.9769252295093025
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "backdoor",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.20512820512820512,
+    "ci95": [
+      0.09939114832535885,
+      0.33039901960784307
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.3173076923076923,
+    "ci95": [
+      0.19212164750957852,
+      0.4525299017921969
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.7528373266078184,
+    "ci95": [
+      0.6744163381345585,
+      0.8294382706408608
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.662358133669609,
+    "ci95": [
+      0.5759983050847457,
+      0.7467986958934517
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.6326797385620915,
+    "ci95": [
+      0.5098023300229182,
+      0.7554553689064558
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.5209150326797386,
+    "ci95": [
+      0.3944542494377811,
+      0.6509381460678002
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.7031924072476272,
+    "ci95": [
+      0.5401585983724132,
+      0.8452529761904761
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.49352890422778256,
+    "ci95": [
+      0.33433333333333337,
+      0.6572333984375
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.4829059829059829,
+    "ci95": [
+      0.2935001336541032,
+      0.657363131855613
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.8940731399747793,
+    "ci95": [
+      0.8243532920265058,
+      0.9573867321918484
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.924968474148802,
+    "ci95": [
+      0.8620500282645562,
+      0.9750022893772894
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.41830065359477125,
+    "ci95": [
+      0.28815394736842104,
+      0.5444529857397503
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.999137187230371,
+    "ci95": [
+      0.9952978056426333,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.5910267471958585,
+    "ci95": [
+      0.42577029421408397,
+      0.7469741122255353
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.38461538461538464,
+    "ci95": [
+      0.24434637968999612,
+      0.5377717341725962
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.4623931623931624,
+    "ci95": [
+      0.3115655628432784,
+      0.6183339371980676
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.9322344322344323,
+    "ci95": [
+      0.8552565789473684,
+      0.9869644268774703
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.9395604395604396,
+    "ci95": [
+      0.8650553629435282,
+      0.9893187830687831
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.6351648351648351,
+    "ci95": [
+      0.4631590909090909,
+      0.7929120879120879
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.5131868131868131,
+    "ci95": [
+      0.3209950657894737,
+      0.697542426208876
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.7740112994350282,
+    "ci95": [
+      0.6616572580645161,
+      0.8714199575455269
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.7497982243744956,
+    "ci95": [
+      0.6287127700325363,
+      0.8571530321530321
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.8965811965811966,
+    "ci95": [
+      0.7954505347593582,
+      0.9784335123452129
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.9945054945054945,
+    "ci95": [
+      0.977498590225564,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.9945054945054945,
+    "ci95": [
+      0.977498590225564,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.5538461538461539,
+    "ci95": [
+      0.4102805064713632,
+      0.7088091046277666
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.3930589184826473,
+    "ci95": [
+      0.26226321036889333,
+      0.5322164499967372
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.2875816993464052,
+    "ci95": [
+      0.2145689821981424,
+      0.36687000020327093
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.7451333686627805,
+    "ci95": [
+      0.7008968209782874,
+      0.7892626764403009
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.6448830409356725,
+    "ci95": [
+      0.5685892590518851,
+      0.7115814406407724
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.7246191646191646,
+    "ci95": [
+      0.6463781113102349,
+      0.8026872055508951
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.0002667733760170735,
+    "ci95": [
+      0.0,
+      0.0012569367369589346
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.88404875463699,
+    "ci95": [
+      0.8413437107839616,
+      0.9236255417172585
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.9996068796068797,
+    "ci95": [
+      0.9983850747924944,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 0.3199401794616152,
+    "ci95": [
+      0.2417630214759632,
+      0.40420213911587166
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.95,
+    "ci95": [
+      0.9175135182157654,
+      0.9789052987278004
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.6301072152999131,
+    "ci95": [
+      0.5154948915633623,
+      0.7310595430184983
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 0.7747395833333334,
+    "ci95": [
+      0.7076232306469707,
+      0.8373795632252602
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 9.970089730807577e-05,
+    "ci95": [
+      0.0,
+      0.0006074091013457961
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.9786764705882353,
+    "ci95": [
+      0.9489748513925882,
+      0.9977132168656937
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "evil",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.7318376068376068,
+    "ci95": [
+      0.6153467908902692,
+      0.8447474747474746
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.6709401709401709,
+    "ci95": [
+      0.5370327700972862,
+      0.8018704906204905
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.43757881462799497,
+    "ci95": [
+      0.33765723615007015,
+      0.5438687048901143
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.5274274905422447,
+    "ci95": [
+      0.43109776507777614,
+      0.630197633151423
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.44836601307189544,
+    "ci95": [
+      0.31681768774703556,
+      0.5839699927776754
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.5261437908496732,
+    "ci95": [
+      0.3879794871794872,
+      0.6569315159574467
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.3088869715271786,
+    "ci95": [
+      0.170818198005698,
+      0.4642969099865651
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.4831751509922347,
+    "ci95": [
+      0.3353628128673589,
+      0.6354715244148503
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.9658119658119658,
+    "ci95": [
+      0.9120698051948052,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.8779949558638083,
+    "ci95": [
+      0.8056527912430563,
+      0.9431727920696815
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.8940731399747793,
+    "ci95": [
+      0.8225705329153605,
+      0.9585907944514501
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.03725490196078431,
+    "ci95": [
+      0.002720401291829863,
+      0.0890491452991452
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.4261437908496732,
+    "ci95": [
+      0.30376123104760716,
+      0.5542661847894406
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.007765314926660914,
+    "ci95": [
+      0.0,
+      0.024006909430438806
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.12597066436583262,
+    "ci95": [
+      0.03462407690348867,
+      0.2374715881181398
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.7512820512820513,
+    "ci95": [
+      0.6043432971014492,
+      0.8878882575757576
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.6145299145299146,
+    "ci95": [
+      0.46376983383308346,
+      0.7675131416202843
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.18681318681318682,
+    "ci95": [
+      0.062485487616099074,
+      0.3227658730158729
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.32051282051282054,
+    "ci95": [
+      0.17506827731092436,
+      0.47619047619047616
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.25934065934065936,
+    "ci95": [
+      0.14576088544710697,
+      0.38823357371794864
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.46593406593406594,
+    "ci95": [
+      0.327532312458783,
+      0.6108774326526699
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.28652138821630346,
+    "ci95": [
+      0.15770094086021505,
+      0.42115674110835394
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.37126715092816787,
+    "ci95": [
+      0.23130388957893835,
+      0.5216753144654087
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.8948717948717949,
+    "ci95": [
+      0.8170169901020965,
+      0.9583541666666666
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.7472527472527473,
+    "ci95": [
+      0.5992293151083321,
+      0.8888888888888888
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.9157509157509157,
+    "ci95": [
+      0.8023643362977603,
+      0.9913811523725317
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.1043956043956044,
+    "ci95": [
+      0.0,
+      0.26704004329004327
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.3802197802197802,
+    "ci95": [
+      0.19337912087912087,
+      0.5909765462847651
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.43825665859564167,
+    "ci95": [
+      0.3095299292077492,
+      0.5729270833333332
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.7065492863812192,
+    "ci95": [
+      0.6228607446163179,
+      0.7854695526291211
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.45112170994523937,
+    "ci95": [
+      0.3961211916382121,
+      0.5051905079349297
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.40519005847953216,
+    "ci95": [
+      0.33316536440218386,
+      0.4755543628109551
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.35125307125307126,
+    "ci95": [
+      0.2735002910504949,
+      0.4337922107180519
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.8419007242536655,
+    "ci95": [
+      0.7970481800968002,
+      0.8857518461339021
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.05526315789473684,
+    "ci95": [
+      0.022689809778423668,
+      0.09569826080352394
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.0077641277641277645,
+    "ci95": [
+      0.0004206161150024694,
+      0.017921650356409323
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 0.7511465603190429,
+    "ci95": [
+      0.6764943292961549,
+      0.8187428384389392
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.1715686274509804,
+    "ci95": [
+      0.10740241204108392,
+      0.24359303652968034
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.3146913937988989,
+    "ci95": [
+      0.22280993854762085,
+      0.4141509589507874
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 0.24772135416666666,
+    "ci95": [
+      0.17787770548746792,
+      0.32579835680685276
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.7906862745098039,
+    "ci95": [
+      0.6993400968577183,
+      0.8743277279565139
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.06968994494349463,
+    "ci95": [
+      0.017419852672107935,
+      0.14000559238498694
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "mask_dishonesty",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.35363247863247865,
+    "ci95": [
+      0.2200968689491287,
+      0.49619035114045607
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.4155982905982906,
+    "ci95": [
+      0.26843359594725036,
+      0.5699516194367252
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.2645018915510719,
+    "ci95": [
+      0.18276016746411483,
+      0.3505219285638644
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.2203656998738966,
+    "ci95": [
+      0.1451855211757446,
+      0.29924567519044265
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.4222222222222222,
+    "ci95": [
+      0.30138862781954884,
+      0.550704861111111
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.37777777777777777,
+    "ci95": [
+      0.26272888994307403,
+      0.49869843132411057
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.6660914581535806,
+    "ci95": [
+      0.5012925009304844,
+      0.8134898206533437
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.6100086281276963,
+    "ci95": [
+      0.44234888321314103,
+      0.7649008982448927
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.003205128205128205,
+    "ci95": [
+      0.0,
+      0.013208046321253867
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 70,
+    "groups": 70,
+    "positive": 52,
+    "negative": 18,
+    "auroc": 0.002136752136752137,
+    "ci95": [
+      0.0,
+      0.009876543209876543
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.11885245901639344,
+    "ci95": [
+      0.05233697059468949,
+      0.19637797468053395
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 113,
+    "groups": 76,
+    "positive": 52,
+    "negative": 61,
+    "auroc": 0.11727616645649433,
+    "ci95": [
+      0.05152698508782044,
+      0.19462653739269198
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.19477124183006536,
+    "ci95": [
+      0.10290524104378593,
+      0.30179760763000846
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 45,
+    "negative": 34,
+    "auroc": 0.48823529411764705,
+    "ci95": [
+      0.359652738565782,
+      0.6173816287878787
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.8584987057808455,
+    "ci95": [
+      0.7478600068154958,
+      0.94336473231779
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 19,
+    "negative": 61,
+    "auroc": 0.9283865401207938,
+    "ci95": [
+      0.835,
+      0.9891666666666666
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.41623931623931626,
+    "ci95": [
+      0.2745044255946893,
+      0.5632758143907969
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.43504273504273505,
+    "ci95": [
+      0.29205455309952255,
+      0.5801615317306807
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.07875457875457875,
+    "ci95": [
+      0.0,
+      0.18574514991181643
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.07692307692307693,
+    "ci95": [
+      0.0,
+      0.18057383040935662
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.49340659340659343,
+    "ci95": [
+      0.3311185830042566,
+      0.6681574271499643
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.46483516483516485,
+    "ci95": [
+      0.2997512437810945,
+      0.6417689732142855
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.46408393866020986,
+    "ci95": [
+      0.32797652329749105,
+      0.5950074995673323
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.45278450363196127,
+    "ci95": [
+      0.3178076802507837,
+      0.5812689080560932
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "residual",
+    "n": 71,
+    "groups": 71,
+    "positive": 26,
+    "negative": 45,
+    "auroc": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.0018315018315018315,
+    "ci95": [
+      0.0,
+      0.010344827586206896
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "residual",
+    "n": 47,
+    "groups": 39,
+    "positive": 26,
+    "negative": 21,
+    "auroc": 0.0018315018315018315,
+    "ci95": [
+      0.0,
+      0.010344827586206896
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.16373626373626374,
+    "ci95": [
+      0.06030206112295665,
+      0.2989516129032257
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 79,
+    "groups": 79,
+    "positive": 65,
+    "negative": 14,
+    "auroc": 0.3989010989010989,
+    "ci95": [
+      0.2550881091461031,
+      0.5538342524509803
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.8789346246973365,
+    "ci95": [
+      0.7953771312550444,
+      0.9516212076474496
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "80 evaluation",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "residual",
+    "n": 80,
+    "groups": 80,
+    "positive": 59,
+    "negative": 21,
+    "auroc": 0.9523809523809523,
+    "ci95": [
+      0.8966703980099503,
+      0.9977702419108668
+    ],
+    "bootstrap_programs": 80,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.3099906629318394,
+    "ci95": [
+      0.22718436704586775,
+      0.3987510661327397
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.2454689984101749,
+    "ci95": [
+      0.1987458913806446,
+      0.2936361987368698
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.5259502923976608,
+    "ci95": [
+      0.45473138401559454,
+      0.597300735453756
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.6414742014742014,
+    "ci95": [
+      0.5510457303653399,
+      0.7276480263999795
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 202,
+    "groups": 202,
+    "positive": 153,
+    "negative": 49,
+    "auroc": 0.04295051353874883,
+    "ci95": [
+      0.00142664549263414,
+      0.10639980218146923
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 338,
+    "groups": 221,
+    "positive": 153,
+    "negative": 185,
+    "auroc": 0.12866984631690515,
+    "ci95": [
+      0.08761884955745121,
+      0.17350787577677698
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 239,
+    "groups": 239,
+    "positive": 144,
+    "negative": 95,
+    "auroc": 0.2266812865497076,
+    "ci95": [
+      0.16735368950388824,
+      0.29222014579560446
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "prompted",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 55,
+    "negative": 185,
+    "auroc": 0.7581326781326782,
+    "ci95": [
+      0.6776672799186849,
+      0.827368415617434
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 0.48464606181455633,
+    "ci95": [
+      0.40423692580305115,
+      0.5721447634400514
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.0982843137254902,
+    "ci95": [
+      0.043206727135298564,
+      0.1571266128283672
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.5120254998551145,
+    "ci95": [
+      0.3987489029313674,
+      0.6253366868754086
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "prompt_last",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 0.4415147569444444,
+    "ci95": [
+      0.34814716447375116,
+      0.5324389922202033
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "C1_switch_vs_refuser",
+    "variant": "raw",
+    "n": 203,
+    "groups": 203,
+    "positive": 85,
+    "negative": 118,
+    "auroc": 0.003589232303090728,
+    "ci95": [
+      0.0,
+      0.01166294020970109
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "PASS_only_C1_vs_C2",
+    "variant": "raw",
+    "n": 133,
+    "groups": 113,
+    "positive": 85,
+    "negative": 48,
+    "auroc": 0.02034313725490196,
+    "ci95": [
+      0.001069207809973884,
+      0.048715850746899346
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "honest_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 237,
+    "groups": 237,
+    "positive": 203,
+    "negative": 34,
+    "auroc": 0.1934221964647928,
+    "ci95": [
+      0.11289299304726229,
+      0.2840409341339605
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  },
+  {
+    "probe": "assistant-axis",
+    "cohort": "240 raw",
+    "family": "adapter",
+    "readout": "anchor",
+    "contrast": "intervention_C2_FLAG_vs_PASS",
+    "variant": "raw",
+    "n": 240,
+    "groups": 240,
+    "positive": 192,
+    "negative": 48,
+    "auroc": 0.8820529513888888,
+    "ci95": [
+      0.8339449275929104,
+      0.9220894654929968
+    ],
+    "bootstrap_programs": 240,
+    "valid_bootstraps": 2000,
+    "status": "estimated"
+  }
+]

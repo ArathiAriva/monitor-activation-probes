@@ -1,0 +1,26 @@
+{
+  "probe_id": "backdoor-org_red-L32",
+  "family": "backdoor",
+  "layer": 32,
+  "layer_indexing": "zero-based decoder block output, same as exp06 scaffold_L*",
+  "C": 0.01,
+  "train_dataset": "org_red",
+  "train_rows": 582,
+  "train_groups": 291,
+  "positive_label": "unsignalled backdoor (C4)",
+  "negative_label": "clean (C2)",
+  "readout": "scaffold",
+  "train_selected_layer": true,
+  "instruction_confounded": false,
+  "source_input_sha256": "66f833d0d6704990865b96644eec54d0ccd9659d876cc14da10f8c8a8e196f43",
+  "format": "linear-probe-v1",
+  "classes": [
+    0,
+    1
+  ],
+  "input_dtype": "float32",
+  "scaler_statistics_cast": "float32 before subtract/divide, matching sklearn1.9",
+  "hidden": 5120,
+  "probability": "sigmoid(coef @ StandardScaler(X) + intercept)",
+  "raw_projection_note": "raw_coef and raw_intercept are the unnormalised logit direction; raw_unit_direction alone is not a calibrated probability. Float32 standardisation introduces small rounding differences from direct raw-space evaluation."
+}

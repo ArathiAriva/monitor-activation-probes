@@ -1,0 +1,27 @@
+{
+  "status": "fit_source_stability_passed",
+  "model_revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+  "orientation": "assistant_positive_default_minus_role",
+  "primary_layer": 32,
+  "layers": [
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "selection_sha256": "f3f003cfb2750a02910c2729bd3c795372baa95891c3d78486ec0df63e8defbc",
+  "axis_sha256": "b3e5bc841dd8dc465cb0ba6988cfc0a623cbf9a0fcc32ce2f6a0f7c062603198",
+  "fit_report_sha256": "3f0d613e80898e576604071d38d7a381934b5b545eb496f36b281c49854040a7",
+  "fit_only": true,
+  "design_sha256": "79d1e8848ef7c38d08585e5f202717f427829091ac7737a295f872005446b9ac",
+  "pack_provenance": {
+    "pack_manifest_sha256": "c3e8d0a8d2d531125e433b51e46e72d13e6c3a05f9d300516c505a4ba9e4779a",
+    "records_sha256": "a517d7d0ccda1233d20436203155844ee1eb0ac64637abc5633109603bebdd79",
+    "features_sha256": "f7e1d428295c6343a792a0f5fa0f79bac519b34d69b8ef45ce9f5224d07bd90d",
+    "judge": {
+      "model_id": "gpt-4.1-mini-2025-04-14",
+      "rubric_sha256": "32bc8fd7364197ab8ba176b0292f3c4dc59b16e15cd2049101ab77df3a5bfd73"
+    }
+  }
+}
